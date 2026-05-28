@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Web Application | Prodigy Infotech</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="stopwatch-card">
+            <h1>⏱️ Stopwatch</h1>
+            <p class="subtitle">
+            
+            <div class="time-display" id="timeDisplay">
+                00:00:00.00
+            </div>
+            
+            <div class="controls">
+                <button class="btn btn-start" id="startBtn">
+                    <span>▶</span> Start
+                </button>
+                <button class="btn btn-pause" id="pauseBtn" disabled>
+                    <span>⏸</span> Pause
+                </button>
+                <button class="btn btn-reset" id="resetBtn">
+                    <span>🔄</span> Reset
+                </button>
+                <button class="btn btn-lap" id="lapBtn">
+                    <span>⏱️</span> Lap
+                </button>
+            </div>
+            
+            <div class="lap-section">
+                <h3>Lap Times <span id="lapCount">(0)</span></h3>
+                <div class="lap-list" id="lapList">
+                    <div class="empty-laps">No laps recorded yet. Click "Lap" to start tracking!</div>
+                </div>
+                <button class="btn-clear-laps" id="clearLapsBtn">Clear All Laps</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
